@@ -4,3 +4,5 @@
 # Zorluk: Kolay
 
 # Öğrenciden istenen: zar_at isimli fonksiyon oluştur. Fonksiyon rastgele 1–6 arasında sayı üretsin ve sonucu return ile döndürsün.
+
+# Erken bitiren öğrenciler iki zar atsın ve toplamlarını hesaplasın.
