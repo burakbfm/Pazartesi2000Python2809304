@@ -32,7 +32,7 @@ for hak in range(1,4):
     elif tahmin > gizli:
         print("Biraz daha aşşağı in")
     else:
-        print("Biraz daha yukarı çık")
+        print("Biraz daha yukarı")
 
     print("Yanlış Tahmin")
 
