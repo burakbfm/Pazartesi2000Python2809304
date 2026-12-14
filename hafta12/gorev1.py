@@ -1,14 +1,15 @@
-GÖREV 1 | Karakter Hasar Alıyor
+# GÖREV 1 | Karakter Hasar Alıyor
 
-Süre: 10 dakika
-Zorluk: Kolay
+# Süre: 10 dakika
+# Zorluk: Kolay
 
-Öğrenciden İstenenler
+# Sizden İstenenler
 
-hasar_al fonksiyonu oluştur.
+# - hasar_al fonksiyonu oluştur.
+# - can ve hasar parametrelerini kullan.
+# - Alınan hasarı mevcut candan çıkar.
+# - Kalan canı return ile döndür.
 
-can ve hasar parametrelerini kullan.
+# ⭐ Bonus – Can Sıfırın Altına Düşmesin
 
-Alınan hasarı mevcut candan çıkar.
-
-Kalan canı return ile döndür.
+# İstenen: Hasar çok yüksek olduğunda kalan can en az 0 olsun.

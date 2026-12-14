@@ -8,3 +8,7 @@
 # - Mevcut can ve iksir miktarı parametrelerini alsın.
 # - İksir miktarını cana eklesin.
 # - Yeni can miktarını döndürsün.
+
+# ⭐ Bonus – Maksimum Can 100 Olsun
+
+# İstenen: İksir kullanıldığında can 100'ü geçmesin.
