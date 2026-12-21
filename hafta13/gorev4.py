@@ -8,3 +8,4 @@ def saldir(can,hasar):
 dusman_can = 40
 
 # for döngüsü kullanılacak for tur in range(1,4:)
+# hasarı 10-20 arası rastgele random ile alın
